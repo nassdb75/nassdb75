@@ -66,3 +66,19 @@ SecNumacadémie (ANSSI), Atelier RGPD (CNIL), Pix, Cisco Networking Academy, Goo
 1. Comprendre le besoin et dire clairement ce qui est possible.
 2. Produire, avec l'aide d'outils d'IA quand c'est utile.
 3. Contrôler chaque livraison avant de l'envoyer.
+
+## Un cas réel : un hôtel indépendant
+
+Fait : site et réservation directe, planning de ménage, outil interne pour l'équipe, visuels et calendrier de publications. Le nom, les chiffres et les clients restent privés.
+
+[Voir le cas et les ajouts possibles](https://nassdb75.github.io/#hotel)
+
+## Concepts à essayer
+
+- [SaaS sur mesure](https://nassdb75.github.io/saas.html) : cinq tableaux de bord animés, par métier
+- [Café de quartier à Casablanca](https://nassdb75.github.io/concepts.html#cafe) : menu et commande en français et en arabe
+- [Société de sécurité sur trois villes](https://nassdb75.github.io/concepts.html#securite) : rondes et main courante
+
+Ce sont des propositions originales, avec des données inventées.
+
+**Marchés servis à distance :** France, Maroc, Sénégal et Afrique francophone, Europe, Golfe, Amérique du Nord.
