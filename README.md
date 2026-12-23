@@ -1,0 +1,66 @@
+# Bonjour, je suis Nassim
+
+22 ans, professionnel débutant et qualifié en maintenance et en systèmes numériques. Je travaille à distance et partout, sur devis.
+Je relie le terrain et le numérique : données propres, outils simples, visuels clairs.
+
+**[Voir le site du bureau d'étude et demander un devis gratuit](https://nassdb75.github.io)**
+
+## Ce que je fais
+
+| Rubrique | Exemples |
+|---|---|
+| **Données** | PDF et tableaux en désordre transformés en fichiers Excel, formules, suivi de stock |
+| **Sites web** | Analyse, correction, optimisation et création de sites, simples ou complexes, avec le framework adapté au besoin |
+| **Restaurants, coiffeurs, hôtels** | Menus sur écran et par QR code, réservation en ligne, carte de fidélité, vente en ligne, supports visuels. Sur devis |
+| **Artisans et entreprises du bâtiment** | Identité numérique complète : site vitrine, formulaire de contact et de devis, fiche Google, visuels. Départements 02, 51, 59, 60, 62 et 80. Sur devis |
+| **Automatisation** | Petits outils sur mesure en Python et JavaScript |
+| **CRM, ERP, MES** | Conseil : analyse du besoin, aide au choix, paramétrage, prise en main |
+| **Machines virtuelles** | Création, supervision et gestion : installation, sauvegardes, mises à jour, suivi des ressources |
+| **Protection informatique** | Hameçonnage : filtres et réglages SPF, DKIM, DMARC. Rançongiciels : sauvegardes testées, mises à jour. Accès : gestionnaire de mots de passe, double authentification, clés d'accès |
+| **Téléphonie, High Phone** | Sur demande : réparation, achat et vente de téléphones dont Google Pixel, réglages de confidentialité, lignes VoIP |
+| **E-commerce et patrimoine numérique** | Suivi des ventes multi-canaux, stock et marges. Portefeuille crypto : aide à la sécurisation et à la sauvegarde, sans jamais détenir vos clés |
+| **Caméras et domotique** | Magasins, supermarchés, bars et boîtes de nuit : caméras, alertes, lumières, accès et consommation, après étude du lieu |
+| **Serveurs et conteneurs** | Proxmox, conteneurs séparés, broker MQTT, sauvegardes testées |
+| **Objets connectés** | Python, MQTT, ESP32, Raspberry Pi, Bluetooth |
+| **Visuels** | Affiches, menus, cartes cadeaux, publications pour les réseaux sociaux, plans animés en 3D avec Blender |
+| **Technique** | GMAO, maintenance informatique, électrique, mécanique, pneumatique et hydraulique (niveaux 1 à 3) |
+
+## Prix de départ
+
+| Service | À partir de | Durée habituelle |
+|---|---|---|
+| Aide à distance, 30 minutes | 23 € | Sur rendez-vous |
+| Sauvegarde automatique testée | 85 €, matériel en plus | 1 à 2 jours |
+| Tableau de bord Excel ou petit outil | 285 € | 1 semaine |
+| Logo simple | 285 € | 1 semaine |
+| Site d'une page | 380 € | 1 semaine |
+| Site vitrine, 3 à 5 pages | 475 €, hébergement en plus | 2 à 3 semaines |
+
+Le reste est sur devis. Le prix final est fixé avant de commencer.
+
+**Projets de plus de 48 heures** : acompte de 20 € à la commande, déduit du total. Le solde est payé à la livraison, quand le résultat correspond au devis.
+
+## Projets
+
+- **[Voir les projets en images](https://github.com/nassdb75/portfolio)** : mini GMAO, planning d'hôtel, mini ERP, menu numérique, suivi e-commerce, objets connectés
+- **[Plans 3D animés](https://github.com/nassdb75/plans-3d-blender)** : du plan 2D à la vidéo en volume
+- **[Refuge](https://github.com/nassdb75/refuge-pixel)** : confidentialité sur Google Pixel, prototype
+- **Carteo** : carte de fidélité numérique pour commerces, en développement
+
+Les données montrées sont inventées. Le code source n'est pas publié. © nassdb75, tous droits réservés.
+
+## Parcours
+
+- Maintenance industrielle : machines, automates et robots
+- Maintenance de parc informatique en site de production
+- Outils numériques pour des commerces indépendants
+
+## Certifications en préparation
+
+SecNumacadémie (ANSSI), Atelier RGPD (CNIL), Pix, Cisco Networking Academy, Google et intelligence artificielle. Chaque attestation sera ajoutée ici une fois obtenue.
+
+## Ma méthode
+
+1. Comprendre le besoin et dire clairement ce qui est possible.
+2. Produire, avec l'aide d'outils d'IA quand c'est utile.
+3. Contrôler chaque livraison avant de l'envoyer.
