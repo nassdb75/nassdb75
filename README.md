@@ -67,6 +67,13 @@ SecNumacadémie (ANSSI), Atelier RGPD (CNIL), Pix, Cisco Networking Academy, Goo
 2. Produire, avec l'aide d'outils d'IA quand c'est utile.
 3. Contrôler chaque livraison avant de l'envoyer.
 
+## Projets en cours
+
+- **Awayti :** application de voyage au Maroc, participation côté numérique
+- **Atelier Dupré, Marrakech :** outils de gestion, visuels et préparation du lancement
+- **Hôtel indépendant :** site, outils de l'équipe et communication
+- D'autres projets confidentiels sont en préparation
+
 ## Un cas réel : un hôtel indépendant
 
 Fait : site et réservation directe, planning de ménage, outil interne pour l'équipe, visuels et calendrier de publications. Le nom, les chiffres et les clients restent privés.
