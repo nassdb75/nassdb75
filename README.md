@@ -13,6 +13,8 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 | **Sites web** | Analyse, correction, optimisation et création de sites, simples ou complexes, avec le framework adapté au besoin |
 | **Restaurants, coiffeurs, hôtels** | Menus sur écran et par QR code, réservation en ligne, carte de fidélité, vente en ligne, supports visuels. Sur devis |
 | **Artisans et entreprises du bâtiment** | Identité numérique complète : site vitrine, formulaire de contact et de devis, fiche Google, visuels. Départements 02, 51, 59, 60, 62 et 80. Sur devis |
+| **Click and collect** | Catalogue, créneaux de retrait, code de contrôle, stock. Produits réglementés : légalité et âge vérifiés pays par pays |
+| **Réseaux sociaux et prospection** | Calendrier, publications, réponses, messages choisis un par un |
 | **Automatisation** | Petits outils sur mesure en Python et JavaScript |
 | **CRM, ERP, MES** | Conseil : analyse du besoin, aide au choix, paramétrage, prise en main |
 | **Machines virtuelles** | Création, supervision et gestion : installation, sauvegardes, mises à jour, suivi des ressources |
