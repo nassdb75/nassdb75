@@ -24,6 +24,8 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 | **Caméras et domotique** | Magasins, supermarchés, bars et boîtes de nuit : caméras, alertes, lumières, accès et consommation, après étude du lieu |
 | **Serveurs et conteneurs** | Proxmox, conteneurs séparés, broker MQTT, sauvegardes testées |
 | **Objets connectés** | Python, MQTT, ESP32, Raspberry Pi, Bluetooth |
+| **Écurie, serre, agroalimentaire** | Capteurs, pluviomètre, arrosage, suivi des animaux et des lots, ERP et MES. Étude du lieu avant installation |
+| **Drones** | Préparation de missions et lecture de journaux de vol. Vols réels selon la réglementation, avec un télépilote en règle |
 | **Visuels** | Affiches, menus, cartes cadeaux, publications pour les réseaux sociaux, plans animés en 3D avec Blender |
 | **Technique** | GMAO, maintenance informatique, électrique, mécanique, pneumatique et hydraulique (niveaux 1 à 3) |
 
@@ -83,6 +85,14 @@ Fait : site et réservation directe, planning de ménage, outil interne pour l'�
 ## Concepts à essayer
 
 - [SaaS sur mesure](https://nassdb75.github.io/saas.html) : cinq tableaux de bord animés, par métier
+- [Services et prix](https://nassdb75.github.io/services.html), présentés par le Chapeau blanc
+- [Infrastructure digitale](https://nassdb75.github.io/infrastructure.html) : site, hébergement, gestion et vente, avec un cas réel
+- [Ateliers](https://nassdb75.github.io/ateliers.html) : téléphonie, serveurs, parking et borne à simuler
+- [Outil DPI](https://nassdb75.github.io/outils.html) : préparer une image pour l'impression
+- [Terrain](https://nassdb75.github.io/terrain.html) : écurie et animaux, serre et pluviomètre, lots agroalimentaires, mission de drone à simuler
+- [Logement](https://nassdb75.github.io/logement.html) et [restauration](https://nassdb75.github.io/restauration.html) : calendriers, ménage, commandes
+- [Compagnon personnel](https://nassdb75.github.io/compagnon.html) : journal, agenda et maison
+- [Vidéos d'une minute](https://nassdb75.github.io/videos.html) : arnaques, vie privée et outils connectés
 - [Café de quartier à Casablanca](https://nassdb75.github.io/concepts.html#cafe) : menu et commande en français et en arabe
 - [Société de sécurité sur trois villes](https://nassdb75.github.io/concepts.html#securite) : rondes et main courante
 
