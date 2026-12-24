@@ -5,6 +5,27 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 
 **[Voir le site du bureau d'étude et demander un devis gratuit](https://nassdb75.github.io)**
 
+## Mes vitrines à essayer
+
+| Vitrine | Ce que l'on peut y faire |
+|---|---|
+| [Réalisations](https://nassdb75.github.io/realisations.html) | Maquettes 3D et outils à ouvrir |
+| [Secteurs](https://nassdb75.github.io/secteurs.html) | 31 métiers et leurs solutions |
+| [Coiffeurs et indépendants](https://nassdb75.github.io/independants.html) | Prendre un rendez-vous, voir la semaine se remplir |
+| [Menus et écrans](https://nassdb75.github.io/ecrans.html) | Rideau, cartes cadeaux, menu et borne |
+| [Factures](https://nassdb75.github.io/factures.html) | Logo, TVA, PDF et export |
+| [Cinéma et stand](https://nassdb75.github.io/cinema.html) | Caisse, stock et dépenses en direct |
+| [Logistique](https://nassdb75.github.io/logistique.html) | Camions, conteneurs et serveurs qui se remplacent |
+| [Réseaux](https://nassdb75.github.io/reseaux.html) | Couper une liaison, voir la route de secours |
+| [Eau et énergie](https://nassdb75.github.io/energie.html) | Dessalement et marée, en simulation |
+| [Équipements et véhicules](https://nassdb75.github.io/equipements.html) | Traceur, antivol, tableau de bord |
+| [Code, API et pare-feu](https://nassdb75.github.io/securite.html) | Tester une règle |
+| [Données et réputation](https://nassdb75.github.io/donnees.html) | Préparer une demande de suppression |
+| [Artistes et événements](https://nassdb75.github.io/artistes.html) | Outils pour créateurs et organisateurs |
+| [Tous les liens](https://nassdb75.github.io/liens.html) | La liste courte, à partager |
+
+[Me contacter](https://nassdb75.github.io/contact.html) · [TikTok](https://www.tiktok.com/@nassdb75) · [Fiverr](https://www.fiverr.com/n2sd75nrd)
+
 ## Ce que je fais
 
 | Rubrique | Exemples |
