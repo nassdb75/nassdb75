@@ -10,7 +10,7 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 | Vitrine | Ce que l'on peut y faire |
 |---|---|
 | [Réalisations](https://nassdb75.github.io/realisations.html) | Maquettes 3D et outils à ouvrir |
-| [Secteurs](https://nassdb75.github.io/secteurs.html) | 31 métiers et leurs solutions |
+| [Secteurs](https://nassdb75.github.io/secteurs.html) | 52 métiers et leurs solutions |
 | [Coiffeurs et indépendants](https://nassdb75.github.io/independants.html) | Prendre un rendez-vous, voir la semaine se remplir |
 | [Menus et écrans](https://nassdb75.github.io/ecrans.html) | Rideau, cartes cadeaux, menu et borne |
 | [Factures](https://nassdb75.github.io/factures.html) | Logo, TVA, PDF et export |
@@ -22,6 +22,27 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 | [Code, API et pare-feu](https://nassdb75.github.io/securite.html) | Tester une règle |
 | [Données et réputation](https://nassdb75.github.io/donnees.html) | Préparer une demande de suppression |
 | [Artistes et événements](https://nassdb75.github.io/artistes.html) | Outils pour créateurs et organisateurs |
+| [Mesure et antidote](https://nassdb75.github.io/mesure.html) | Compter les visites, bloquer les traceurs |
+| [Lignes de production](https://nassdb75.github.io/ligne.html) | Schémas électriques, pneumatiques et QR codes |
+| [Balises Bluetooth](https://nassdb75.github.io/balises.html) | Retrouver un objet dans un bâtiment |
+| [Bots et messagerie](https://nassdb75.github.io/bots.html) | Discuter avec un bot d'exemple |
+| [Site de 1 400 m²](https://nassdb75.github.io/grand-site.html) | Wi-Fi, switch et caméras |
+| [Nettoyage informatique](https://nassdb75.github.io/nettoyage.html) | Matériel et cloud, sur rendez-vous |
+| [Avocats et soignants](https://nassdb75.github.io/cabinets.html) | Temps, appels et tâches |
+| [Assistant de présence](https://nassdb75.github.io/presence.html) | Écran simple pour aînés |
+| [International](https://nassdb75.github.io/international.html) | Dix régions et leurs règles |
+| [Google Ads](https://nassdb75.github.io/publicite.html) | Surveiller un budget, aussi au Portugal |
+| [Pointage et équipe](https://nassdb75.github.io/pointage.html) | Heures, tâches et écran d'open space |
+| [Flotte de location](https://nassdb75.github.io/flotte.html) | Rendement de chaque voiture |
+| [Achat et revente](https://nassdb75.github.io/achat-revente.html) | Marge réelle et annonce |
+| [GMAO](https://nassdb75.github.io/gmao.html) | Signaler, réparer, suivre les pièces |
+| [Sport et galas](https://nassdb75.github.io/sport.html) | Composer une affiche et la télécharger |
+| [Visuels d'aménagement](https://nassdb75.github.io/amenagement.html) | Comparer une pièce avant et après |
+| [Lumière, son et couleur](https://nassdb75.github.io/ambiance.html) | Régler une salle, mesurer un écart de couleur |
+| [Montage et documentaire](https://nassdb75.github.io/production.html) | Contrôler et corriger des sous-titres |
+| [Campements et switchs](https://nassdb75.github.io/campements.html) | Configurer 24 ports, préparer un camp |
+| [Métrologie](https://nassdb75.github.io/metrologie.html) | Alertes et étalonnage de capteurs |
+| [Guides](https://nassdb75.github.io/guides.html) | Fiche gratuite et livres à venir |
 | [Tous les liens](https://nassdb75.github.io/liens.html) | La liste courte, à partager |
 
 [Me contacter](https://nassdb75.github.io/contact.html) · [TikTok](https://www.tiktok.com/@nassdb75) · [Fiverr](https://www.fiverr.com/n2sd75nrd)
@@ -106,7 +127,7 @@ Fait : site et réservation directe, planning de ménage, outil interne pour l'�
 ## Concepts à essayer
 
 - [SaaS sur mesure](https://nassdb75.github.io/saas.html) : cinq tableaux de bord animés, par métier
-- [Services et prix](https://nassdb75.github.io/services.html), présentés par le Chapeau blanc
+- [Services et prix](https://nassdb75.github.io/services.html), présentés par White Hat Casablanca
 - [Infrastructure digitale](https://nassdb75.github.io/infrastructure.html) : site, hébergement, gestion et vente, avec un cas réel
 - [Ateliers](https://nassdb75.github.io/ateliers.html) : téléphonie, serveurs, parking et borne à simuler
 - [Outil DPI](https://nassdb75.github.io/outils.html) : préparer une image pour l'impression
