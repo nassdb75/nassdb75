@@ -10,7 +10,7 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 | Vitrine | Ce que l'on peut y faire |
 |---|---|
 | [Réalisations](https://nassdb75.github.io/realisations.html) | Maquettes 3D et outils à ouvrir |
-| [Secteurs](https://nassdb75.github.io/secteurs.html) | 52 métiers et leurs solutions |
+| [Secteurs](https://nassdb75.github.io/secteurs.html) | 59 métiers et leurs solutions |
 | [Coiffeurs et indépendants](https://nassdb75.github.io/independants.html) | Prendre un rendez-vous, voir la semaine se remplir |
 | [Menus et écrans](https://nassdb75.github.io/ecrans.html) | Rideau, cartes cadeaux, menu et borne |
 | [Factures](https://nassdb75.github.io/factures.html) | Logo, TVA, PDF et export |
@@ -31,6 +31,14 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 | [Avocats et soignants](https://nassdb75.github.io/cabinets.html) | Temps, appels et tâches |
 | [Assistant de présence](https://nassdb75.github.io/presence.html) | Écran simple pour aînés |
 | [International](https://nassdb75.github.io/international.html) | Dix régions et leurs règles |
+| [Sites qui vendent](https://nassdb75.github.io/sites.html) | Hôtel, épicerie, location : le site et sa gestion |
+| [Dessalement, open source](https://nassdb75.github.io/dessalement.html) | Régler une usine d'eau, code sous licence MIT |
+| [Assistance et garantie](https://nassdb75.github.io/assistance.html) | Aide à distance, panne et remises |
+| [Rendement de l'eau](https://nassdb75.github.io/eau.html) | Station de lavage : litres, recyclage et fuites |
+| [Conseil patrimonial](https://nassdb75.github.io/conseil.html) | Questions d'argent, prix affiché avant |
+| [Hébergement](https://nassdb75.github.io/hebergement.html) | Domaine, e-mails, sécurité et sauvegardes |
+| [Dark kitchen](https://nassdb75.github.io/darkkitchen.html) | Commander, voir la cuisine, comprendre le prix |
+| [Design et cartes cadeaux](https://nassdb75.github.io/design.html) | Créer une carte, composer un lot |
 | [Google Ads](https://nassdb75.github.io/publicite.html) | Surveiller un budget, aussi au Portugal |
 | [Pointage et équipe](https://nassdb75.github.io/pointage.html) | Heures, tâches et écran d'open space |
 | [Flotte de location](https://nassdb75.github.io/flotte.html) | Rendement de chaque voiture |
@@ -93,7 +101,7 @@ Le reste est sur devis. Le prix final est fixé avant de commencer.
 - **[Refuge](https://github.com/nassdb75/refuge-pixel)** : confidentialité sur Google Pixel, prototype
 - **Carteo** : carte de fidélité numérique pour commerces, en développement
 
-Les données montrées sont inventées. Le code source n'est pas publié. © nassdb75, tous droits réservés.
+Les données montrées sont inventées. Le code source n'est pas publié, sauf le simulateur de dessalement sous licence MIT. © nassdb75, tous droits réservés.
 
 ## Parcours
 
