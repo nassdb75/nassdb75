@@ -5,12 +5,38 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 
 **[Voir le site du bureau d'étude et demander un devis gratuit](https://nassdb75.github.io)**
 
+<details><summary><b>English</b></summary>
+
+I am Nassim, a digital and maintenance technician working remotely. I build websites, digital menus, dashboards, small business software, clean spreadsheets, networks, 3D mockups and short videos. Quotes are free and the price is fixed before work starts.
+[English site](https://nassdb75.github.io/index-en.html) · [Contact](https://nassdb75.github.io/contact.html)
+
+</details>
+<details><summary><b>Español</b></summary>
+
+Soy Nassim, técnico digital y de mantenimiento. Trabajo a distancia. Creo sitios web, menús digitales, paneles de control, programas a medida, hojas de cálculo, redes, maquetas 3D y vídeos cortos. El presupuesto es gratuito y el precio se fija antes de empezar.
+[Ver el sitio](https://nassdb75.github.io/) · [Contacto](https://nassdb75.github.io/contact.html)
+
+</details>
+<details><summary><b>Nederlands</b></summary>
+
+Ik ben Nassim, technicus voor digitale systemen en onderhoud. Ik werk op afstand. Ik maak websites, digitale menu's, dashboards, software op maat, spreadsheets, netwerken, 3D-modellen en korte video's. De offerte is gratis en de prijs staat vast voordat het werk begint.
+[Naar de site](https://nassdb75.github.io/) · [Contact](https://nassdb75.github.io/contact.html)
+
+</details>
+<details><summary><b>العربية</b></summary>
+
+<p dir="rtl">أنا نسيم، تقني في الأنظمة الرقمية والصيانة، أعمل عن بعد. أنجز مواقع إلكترونية وقوائم طعام رقمية ولوحات متابعة وبرامج حسب الطلب وجداول وشبكات ومجسمات ثلاثية الأبعاد وفيديوهات قصيرة. عرض السعر مجاني، ويُحدد الثمن قبل بدء العمل.</p>
+
+[الموقع](https://nassdb75.github.io/) · [اتصل بنا](https://nassdb75.github.io/contact.html)
+
+</details>
+
 ## Mes vitrines à essayer
 
 | Vitrine | Ce que l'on peut y faire |
 |---|---|
 | [Réalisations](https://nassdb75.github.io/realisations.html) | Maquettes 3D et outils à ouvrir |
-| [Secteurs](https://nassdb75.github.io/secteurs.html) | 59 métiers et leurs solutions |
+| [Secteurs](https://nassdb75.github.io/secteurs.html) | 70 métiers et leurs solutions |
 | [Coiffeurs et indépendants](https://nassdb75.github.io/independants.html) | Prendre un rendez-vous, voir la semaine se remplir |
 | [Menus et écrans](https://nassdb75.github.io/ecrans.html) | Rideau, cartes cadeaux, menu et borne |
 | [Factures](https://nassdb75.github.io/factures.html) | Logo, TVA, PDF et export |
@@ -51,6 +77,20 @@ Je relie le terrain et le numérique : données propres, outils simples, visuels
 | [Campements et switchs](https://nassdb75.github.io/campements.html) | Configurer 24 ports, préparer un camp |
 | [Métrologie](https://nassdb75.github.io/metrologie.html) | Alertes et étalonnage de capteurs |
 | [Guides](https://nassdb75.github.io/guides.html) | Fiche gratuite et livres à venir |
+| [Débit, crédit et reporting](https://nassdb75.github.io/debit-credit.html) | Coût du salariat, audit, points forts et faibles |
+| [Cabinets comptables](https://nassdb75.github.io/comptables.html) | Services informatiques pour cabinets |
+| [Cas concrets](https://nassdb75.github.io/cas-concrets.html) | Six problèmes, leur solution et un prototype |
+| [Café solaire de plage](https://nassdb75.github.io/sidi-rahal.html) | Étude 3D, plans cotés et rentabilité |
+| [Kebab et café, un seul lieu](https://nassdb75.github.io/kebab-coffee.html) | Maquette 3D et ressources partagées |
+| [Franchise sur parking](https://nassdb75.github.io/franchise-monde.html) | Six pays, plan et calcul |
+| [Logiciels par métier](https://nassdb75.github.io/logiciels.html) | Composer son abonnement |
+| [Boutique en ligne](https://nassdb75.github.io/boutique-en-ligne.html) | Essayer la boutique avant de la payer |
+| [Montage vidéo](https://nassdb75.github.io/montage-video.html) | Retirer les silences, recadrer en vertical |
+| [Streaming](https://nassdb75.github.io/streaming.html) | Diffuser en direct sur plusieurs plateformes |
+| [QR code](https://nassdb75.github.io/qr.html) | Transformer un lien ou un PDF |
+| [Jeux de mots](https://nassdb75.github.io/aide-magic.html) | Anagrammes et mots croisés |
+| [Black Box](https://nassdb75.github.io/black-box.html) | Le jeu du patron |
+| [Veille santé](https://nassdb75.github.io/veille-sante.html) | Nouveautés médicales, avec la source |
 | [Tous les liens](https://nassdb75.github.io/liens.html) | La liste courte, à partager |
 
 [Me contacter](https://nassdb75.github.io/contact.html) · [TikTok](https://www.tiktok.com/@nassdb75) · [Fiverr](https://www.fiverr.com/n2sd75nrd)
